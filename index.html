@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff69bd">
+  <meta name="description" content="A free first website draft in one day. No commitment: continue only if you love it. Affordable website, CRM, funnel and automation help from Sheryl Villavicencio.">
+  <title>Big Business Dreams. Small Budget? | Sheryl V.</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #091747;
+      --pink: #f30b79;
+      --pink-light: #ff84cb;
+      --yellow: #ffe600;
+      --paper: #fff9fd;
+      --muted: #4b5270;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(circle, rgba(9,23,71,.1) 1.5px, transparent 1.8px) 0 0/19px 19px,
+        linear-gradient(140deg, #ff73c1, #ffb1df 48%, #c4c4ff);
+      color: var(--navy);
+      font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar { background: var(--navy); color: #fff; }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-mark { display: grid; width: 42px; height: 42px; place-items: center; border: 2px solid #fff; border-radius: 50%; color: #fff; font: italic 700 17px Georgia, serif; }
+    .brand-copy { display: grid; font-size: 13px; font-weight: 850; line-height: 1.2; }
+    .brand-copy small { color: #ff8bcc; font-size: 10px; font-weight: 700; }
+    .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 9px; padding: 11px 22px; border: 3px solid #fff; border-radius: 999px; background: var(--pink); box-shadow: 0 5px 0 #091747; color: #fff; font-size: 15px; font-weight: 950; text-decoration: none; transition: transform .16s ease, box-shadow .16s ease; }
+    .button:hover { box-shadow: 0 2px 0 #091747; transform: translateY(3px); }
+    .nav .button { min-height: 43px; padding: 8px 17px; font-size: 13px; }
+
+    .hero { padding: clamp(35px, 6vw, 75px) 0 48px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0,.88fr) minmax(420px,1.12fr); align-items: center; gap: clamp(22px,3vw,42px); }
+    .copy { padding: clamp(22px,4vw,42px); border: 3px solid var(--navy); border-radius: 25px; background: var(--paper); box-shadow: 9px 10px 0 var(--navy); }
+    .eyebrow { display: inline-block; padding: 5px 11px; border-radius: 999px; background: #eaeaff; color: var(--navy); font-size: 10px; font-weight: 950; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 17px 0 15px; font-size: clamp(39px,5.1vw,61px); font-weight: 1000; letter-spacing: -.065em; line-height: .98; }
+    h1 span { display: block; color: var(--pink); }
+    .lede { margin: 0; color: #333c62; font-size: clamp(15px,1.55vw,18px); font-weight: 550; line-height: 1.62; }
+    .lede strong { color: var(--navy); font-weight: 900; }
+    .offer-note { margin: 19px 0 0; padding: 13px 15px; border-left: 5px solid var(--pink); border-radius: 0 12px 12px 0; background: #ffe6f4; color: #293154; font-size: 13px; font-weight: 650; }
+    .offer-note strong { color: var(--pink); }
+    .cta-row { margin-top: 21px; }
+    .cta-row .button { min-height: 56px; padding-inline: 26px; font-size: 17px; }
+    .conditions { margin: 13px 0 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .poster-wrap { position: relative; display: flex; justify-content: center; }
+    .poster-link { display: block; width: min(100%, 590px); overflow: visible; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+    .poster { display: block; width: 100%; height: auto; }
+    .quick-facts { padding: 17px 0; border-top: 3px solid var(--navy); background: var(--navy); color: #fff; }
+    .fact-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 11px 30px; text-align: center; }
+    .fact { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 850; }
+    .fact i { color: var(--yellow); font-size: 17px; font-style: normal; }
+    footer { padding: 22px 0 27px; color: var(--navy); font-size: 12px; font-weight: 650; text-align: center; }
+    footer a { font-weight: 900; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: minmax(0,1fr) minmax(280px,.9fr); gap: 26px; }
+      .copy { padding: 24px; }
+      h1 { font-size: clamp(37px,6.1vw,51px); }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(540px, calc(100% - 32px)); }
+      .nav { min-height: 64px; }
+      .hero { padding-top: 30px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .copy { padding: 24px; }
+      h1 { font-size: clamp(43px,11vw,60px); }
+      .poster-wrap { width: min(100%, 520px); margin-inline: auto; }
+      .fact-row { align-items: flex-start; flex-direction: column; gap: 10px; text-align: left; }
+    }
+    @media (max-width: 390px) {
+      .wrap { width: calc(100% - 26px); }
+      .brand-copy { font-size: 12px; }
+      .nav .button { min-height: 40px; padding: 7px 13px; font-size: 12px; }
+      .copy { padding: 20px; }
+      .cta-row .button { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Sheryl V., back to top">
+        <span class="brand-mark" aria-hidden="true">SV</span>
+        <span class="brand-copy">Sheryl V.<small>WEBSITES · CRM · FUNNELS</small></span>
+      </a>
+      <a class="button" href="https://m.me/SherylVGHLSpecialistSMM" target="_blank" rel="noopener noreferrer">Talk to me <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid wrap">
+        <div class="copy">
+          <span class="eyebrow">A no-pressure website offer</span>
+          <h1>Your website draft.<span>Free in 1 day!</span></h1>
+          <p class="lede">I’ll create your first website draft <strong>for free in one day.</strong> Love it? We’ll agree on the price to finish and launch it. Not for you? <strong>No commitment and no charge.</strong></p>
+          <p class="offer-note">Need more than a website? I also build <strong>affordable CRMs, funnels, and automations</strong> to help your business keep growing.</p>
+          <div class="cta-row">
+            <a class="button" href="https://m.me/SherylVGHLSpecialistSMM" target="_blank" rel="noopener noreferrer">Talk to me <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="conditions">One-day timing starts once we agree on the first-draft scope and I have the content and access needed. There’s no charge for the draft; you decide whether to continue before any paid work begins.</p>
+        </div>
+
+        <div class="poster-wrap">
+          <a class="poster-link" href="https://m.me/SherylVGHLSpecialistSMM" target="_blank" rel="noopener noreferrer" aria-label="Message Sheryl about a website, CRM, automation, or funnel">
+            <img class="poster" src="assets/sheryl-comic-transparent.png" alt="Sheryl's uploaded transparent comic-style illustration about affordable websites, CRM, automation, and funnels.">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Offer summary">
+      <div class="fact-row wrap">
+        <span class="fact"><i aria-hidden="true">✦</i> Free website first draft</span>
+        <span class="fact"><i aria-hidden="true">⚡</i> Built in one day*</span>
+        <span class="fact"><i aria-hidden="true">✓</i> Pay only if you love it and continue</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Big business dreams, friendly budgets. <a href="https://portfolio.sherylvillavicencio.com/">Meet Sheryl Villavicencio</a></div>
+  </footer>
+</body>
+</html>
